@@ -1,15 +1,6 @@
+# P1L1 Introduction and Overview
 # 什麼是軟體工程？
 * In a nutshell, the art and method to create a large software.
-
-# 軟體開發流程
-* Model
-* Requirement
-* Analysis
-* Implementation
-* Testing
-* Release
-
-* 要找對人，找有相關能力的人
 
 # 軟體工程的訓練
 ![](media/20170916_194623.png)
@@ -97,6 +88,16 @@
     * save, restore and check the differences versions of the code
 * coverage and verification tools
     * It can help during testing
+
+# 軟體開發流程
+* Model
+* Requirement
+* Analysis
+* Implementation
+* Testing
+* Release
+
+* 要找對人，找有相關能力的人
 
 # 雜記
 * 如果帳號內有多個organization，Fork時會詢問要選擇哪一個
