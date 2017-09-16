@@ -32,10 +32,35 @@
     * hardware -> software
     * development effort is increasing
     ![](media/20170916_200525.png)
-        * programming effort:一人可完成
-        * software engineering effort:需多人分工合作
+        * programming effort : 一人可完成
+        * software engineering effort : 需多人分工合作
     * slow developer's productivity growth
     ![](media/20170916_200743.png)
+
+# Study of 9 software developement contracts
+![](media/20170916_201429.png)
+* 可以看出寫出一個成功的程式不簡單
+
+# Software development
+![](media/20170916_202131.png)
+* software process : abstract idea -> concrete system
+* but the process is too big, we need to break down into several systematic and formal steps.
+
+# Software Process
+![](media/20170916_202414.png)
+1. waterfall
+    * go from one phase to the another in the same way
+    * 一步接著一步，遵守嚴謹流程
+2. evolutionary prototyping
+    * start with an initial prototype and evolve it based on the feedback from the customer
+    * 相對於waterfall，演化會隨狀況調整
+3. RUP/USP
+    * Rational Unified Process, RUP 統一軟體開發過程
+    * Unified Softaware Process, USP
+    * more formal process
+    * heavily use of UML
+4. agile(敏捷)
+    * sacrifice the discipline a little bit, to be more flexible and able to encounter changes
 
 # 雜記
 * 如果帳號內有多個organization，Fork時會詢問要選擇哪一個
