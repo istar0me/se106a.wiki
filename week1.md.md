@@ -84,7 +84,19 @@
     * responding to problems that were reported from the field after we released the software (向使用者的錯誤做出回應)
 
 # Tools of the trade
-
+![](media/20170916_205945.png)
+* 有了工具，可以把開發者的生產力提高到接近程式的複雜程度
+* development : punch card -> IDEs
+* language : machine code -> high-level languages
+* debugging : print lines -> symbolic debuggers
+![](media/20170916_210459.png)
+* IDE
+    * integrated development environment, IDE
+    * write, compile, run, debug and test your code
+* VCS(git)
+    * save, restore and check the differences versions of the code
+* coverage and verification tools
+    * It can help during testing
 
 # 雜記
 * 如果帳號內有多個organization，Fork時會詢問要選擇哪一個
