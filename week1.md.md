@@ -24,5 +24,9 @@
 * KeJyun學習日誌: [在github建立靜態網站](http://blog.kejyun.com/2013/06/Build-Web-Page-On-Github.html)
 * 老師講解[alltracking](https://github.com/cccnqu/alltracking/wiki)的GitHub project
 
-# phototest
-![test](20170916 194623.png)
+# 軟體工程的訓練
+![](20170916_194623.png)
+1. methodology(方法論)
+2. technique(技巧)
+3. tools(工具)
+4. fits budget(符合預算)
