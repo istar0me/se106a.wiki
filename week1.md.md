@@ -4,13 +4,6 @@
 # 軟體開發流程
 * Model
 * Requirement
-    * 需求分析先不用考慮技術
-    * 把需求寫成自然語言(如中文)的usecase，不要先寫程式
-    * usecase轉換成程式：
-        * 名詞：物件
-        * 動詞：物件的方法(函數)
-        * 形容詞：欄位
-    * 要有實用性，並與競品做出差異性與區隔
 * Analysis
 * Implementation
 * Testing
@@ -61,6 +54,33 @@
     * heavily use of UML
 4. agile(敏捷)
     * sacrifice the discipline a little bit, to be more flexible and able to encounter changes
+
+# Quiz:專業的軟體工程師一天寫幾行程式？
+![](media/20170916_204244.png)
+* When we developing a system, writing code is not the only thing
+
+# Software Phases
+![](media/20170916_204507.png)
+1. Requirement Engineering
+    * talk to customer and skateholder(持股者), whoever we build the software for.
+    * try to understand what kind of system we want to build
+    * 需求分析先不用考慮技術
+    * 把需求寫成自然語言(如中文)的usecase，不要先寫程式
+    * usecase轉換成程式：
+        * 名詞：物件
+        * 動詞：物件的方法(函數)
+        * 形容詞：欄位
+    * 要有實用性，並與競品做出差異性與區隔
+2. Design
+    * high-level strcuture(more detailed)
+3. Implementation
+    * coding
+4. Verification and Validation(驗證)
+    * make sure the code behaviored as intended
+5. Maintenance
+    * add new functionality
+    * fix bug
+    * responding to problems that were reported from the field after we released the software (向使用者的錯誤做出回應)
 
 # 雜記
 * 如果帳號內有多個organization，Fork時會詢問要選擇哪一個
