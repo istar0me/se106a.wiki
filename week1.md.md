@@ -1,3 +1,6 @@
+# 什麼是軟體工程？
+* In a nutshell, the art and method to create a large software.
+
 # 軟體開發流程
 * Model
 * Requirement
@@ -20,3 +23,6 @@
 * Markdown的圖片格式：`![placeholder](photo_url)`
 * KeJyun學習日誌: [在github建立靜態網站](http://blog.kejyun.com/2013/06/Build-Web-Page-On-Github.html)
 * 老師講解[alltracking](https://github.com/cccnqu/alltracking/wiki)的GitHub project
+
+# phototest
+![test](20170916 194623.png)
