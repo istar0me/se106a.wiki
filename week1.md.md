@@ -60,12 +60,12 @@
 2. Design
     * high-level strcuture(more detailed)
     * 把需求寫成自然語言(如中文)的usecase，不要先寫程式
-    * 要有實用性，並與競品做出差異性與區隔
-3. Implementation
-    * usecase轉換成程式：
+        * usecase轉換成程式：
         * 名詞：物件
         * 動詞：物件的方法(函數)
         * 形容詞：欄位
+    * 要有實用性，並與競品做出差異性與區隔
+3. Implementation
     * coding
 4. Verification and Validation(驗證)
     * make sure the code behaviored as intended
