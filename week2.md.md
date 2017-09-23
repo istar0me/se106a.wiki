@@ -1,14 +1,15 @@
 # What is the software lifecycle?
 From Barry Bohem
 * What should I do next?
-* How long hsould I do it for?
+* How long should I do it for?
 * Sequence of decisions that determine the history of your software
 * There are many ways in which you can make these decisions
 * It is important to understand which models are good for which situations
-* small projects are usually appropriate for agile
-* larger projects may require a more rigorous approach
-* criticality of the software also plays an important role when choosing a model
-* And so deos the expected variability in the requirements
+* approach choosing
+    * small projects are usually appropriate for agile
+    * larger projects may require a more rigorous approach
+* criticality(危急程度) of the software also plays an important role when choosing a model
+* And so does the expected variability(可變性) in the requirements
 
 # Requirement Engineering
 > RE is the process of establishing the needs of skateholders that are to be saved by software
@@ -21,6 +22,51 @@ From Barry Bohem
     * validation
     * management
 * 過程通常為迭代式(iteration)，而非是線性(lineral)
+
+# Design
+> Software design is the phase where the software requirements are analyzed in order to produce a description of internal structrue and organization of the system
+
+![](media/20170923_212508.png)
+
+* High level -> Low level (top down)
+* Design Activities -> Design Products
+
+# Implementation
+> Implementation phase what we do is takeing care of realizing the design of the system that we just created and create an actual software system
+
+### Four principles
+![](media/20170923_213743.png)
+1. Reduction of complexity
+2. Anticipation of diversity : 考慮軟體會隨著時間改變，而要預測可能會演化的結果
+3. Structing for validation (desgin for testability)
+    * easily testable
+4. use of (external) standards
+    * e.g. coding standard, naming standard
+
+# Verfication and Validation
+> aims to check that the software system meets its specification and fulfills its intended purpose
+
+![](media/20170923_220934.png)
+* 雖然兩者中文皆譯成驗證，但意義不同
+* Validation : did we build the right system?
+    * meet the requirement/specification
+* Verification : did we build the system right?
+    * fulfuills its intended purpose
+    * performed at different levels
+        * Unit level : test the individual units
+        * Integration level : test the interaction between the different units
+        * System testing : test the system at whole
+            * we will apply validation and other testing techiques (stress testing or robustness testing)
+
+# Maintenance
+![](media/20170923_221752.png)
+### Three kind of maintenance activities:
+* Corrective maintenance(校正維護) : eliminate problems with the code (fix bug)
+* Perfective maintenance(完善性維護) : add features, make it more efficient
+* Adaptive maintence(適應維護) : take of environment changes
+
+除了上述的維護，發布新版本時必須注意迴歸測試
+* Regression testing(迴歸測試) : 測試修改好的新版本有無問題，避免發布新版本後還要重發修正版
 
 # Apache 2.0 v.s. MIT
 * Apache 2.0 : 
