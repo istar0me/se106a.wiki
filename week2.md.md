@@ -84,7 +84,7 @@ From Barry Bohem
 # Sipral(螺旋) Process
 ![](media/20170924_152711.png)
 * incremental risk-oriented lifecycle model
-* four main phases :
+* 4 main phases :
     1. determine objectives(目標)
     2. identify and resolve risk
     3. development and tests
@@ -95,8 +95,44 @@ From Barry Bohem
     * software produce early
 * Cons : 
     * specific expertise(專業知識)
-    * highly dependent on risk analysis
+    * highly dependent on(取決於) risk analysis
     * complex
+
+# Evolutionary Prototyping Process
+![](media/20170924_163201.png)
+* 4 phases :
+    1. initial concept
+    2. design and implement initial prototype
+    3. refine prototype until acceptable
+    4. complete and realease prototype
+* the system is continually refined and rebuild
+* ideal process when not all requirements are well understood
+* Pros :
+    * immediate feedback
+* Cons :
+    * Difficult to plan
+
+# Rational Unified Process, RUP
+![](media/20170924_164001.png)
+* based on UML
+* worked in an iterative way : it perform different iterations, each iteration performs four phases
+* 4 phases :
+    1. inception(起初)
+        * what is the scope of the work/project?
+        * what is the domain?
+        * perform initial cost and budget estimates
+    2. elaboration(細化)
+        * focus on the domain analysis
+        * define the basic architcture
+        * most of analysis and design happens
+    3. construction
+        * the bulk of development actually occurs
+        * most of implementation happens
+    4. transistion
+        * phase where the system : development -> production
+        * most of deployment
+
+
 
 # Apache 2.0 v.s. MIT
 * Apache 2.0 : 
