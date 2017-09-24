@@ -21,7 +21,7 @@ From Barry Bohem
     * specification
     * validation
     * management
-* 過程通常為迭代式(iteration)，而非是線性(lineral)
+* 過程通常為迭代式(iteration)，而非是線性(linear)
 
 # Design
 > Software design is the phase where the software requirements are analyzed in order to produce a description of internal structrue and organization of the system
