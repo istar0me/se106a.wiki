@@ -68,6 +68,36 @@ From Barry Bohem
 除了上述的維護，發布新版本時必須注意迴歸測試
 * Regression testing(迴歸測試) : 測試修改好的新版本有無問題，避免發布新版本後還要重發修正版
 
+# Softawre Process/Lifecycle Model
+![](media/20170924_151129.png)
+1. Determine the order
+    * What should we do next?
+2. Establish the transition criteria(標準)
+    * How long should we continue to do it for each activity?
+
+# Waterfall Process
+![](media/20170924_152656.png)
+* Suitable for the domain is well known and the technologies involved are well understood
+* Pros : find errors early
+* Cons : not flexible
+
+# Sipral(螺旋) Process
+![](media/20170924_152711.png)
+* incremental risk-oriented lifecycle model
+* four main phases :
+    1. determine objectives(目標)
+    2. identify and resolve risk
+    3. development and tests
+    4. plan the next iteration
+* Pros :
+    * risk reduction : extensive(廣泛的) risk analysis does reduce the chances of the project to fail
+    * funcionality can be added
+    * software produce early
+* Cons : 
+    * specific expertise(專業知識)
+    * highly dependent on risk analysis
+    * complex
+
 # Apache 2.0 v.s. MIT
 * Apache 2.0 : 
     * react.js 用 apache 2.0
