@@ -74,6 +74,12 @@ From Barry Bohem
     * What should we do next?
 2. Establish the transition criteria(標準)
     * How long should we continue to do it for each activity?
+### We are introducing 5 common models:
+1. waterfall
+2. sipral(螺旋)
+3. Evolutionary prototyping
+4. Rational Unified Process, RUP
+5. Agile
 
 # Waterfall Process
 ![](media/20170924_152656.png)
@@ -94,7 +100,7 @@ From Barry Bohem
     * funcionality can be added
     * software produce early
 * Cons : 
-    * specific expertise(專業知識)
+    * need specific expertise(專業知識)
     * highly dependent on(取決於) risk analysis
     * complex
 
@@ -132,7 +138,58 @@ From Barry Bohem
         * phase where the system : development -> production
         * most of deployment
 
+# Agile Process
+![](media/20170924_172037.png)
+* based on highly iterative and incremental development
+* Test Driven Development, TDD
+    1. RED (fail) : wrtie a test that fails
+        * write **test case** that encode requirements
+        * haven't writen code yet
+    2. GREEN (pass) : make only enoygh code for it to pass
+    3. Refactor : improve code quality
+        * make it more readable, maintainable
 
+# Choosing a Model
+* crucial than any other major planning decision
+![](media/20170924_173321.png)
+
+### Consideration Factors
+1. Requirements understanding
+2. Expected lifetime
+3. Risk
+    * Do we know the domain very well?
+    * Do we know exactly the techonologies involved?
+    * true -> traditional ; false -> agile, flexiable
+4. Schedule constraints (time & resources)
+5. Interaction with management/customers
+    * 只有需與客戶持續性互動的產品需要此過程
+    * 若沒有這層互動關係，只需要處理initial phase, some checking points
+    * 顧客難以親近(inaccessible)，應先遵守流程再考慮顧客的時間
+6. Expertise
+    * Do we have people that know the technologies we're using?
+    * Do we know people that know specific kind or process?
+
+# Quiz : Choosing a model
+![](media/20170924_175222.png)
+
+### Q1
+* Why?
+    * It's a context that where requirements are usually well understood
+    * It's a system that we don't expect requirements to change dramatically over time
+
+### Q2
+* Both spiral and evolutionary prototyping model will work(兩個答案都對)
+
+# Lifecycle Documents
+![]()
+* Documenting the activities carried out during the different phases
+* The document we produce are used to :
+    * communicative details of the software systems
+    * difference the colors, ensure the correct implementation
+    * facilitate maintenance
+    * ...
+
+<hr>
 
 # Apache 2.0 v.s. MIT
 * Apache 2.0 : 
