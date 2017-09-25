@@ -76,7 +76,7 @@ From Barry Bohem
     * How long should we continue to do it for each activity?
 ### We are introducing 5 common models:
 1. waterfall
-2. sipral(螺旋)
+2. spiral(螺旋)
 3. Evolutionary prototyping
 4. Rational Unified Process, RUP
 5. Agile
@@ -87,7 +87,7 @@ From Barry Bohem
 * Pros : find errors early
 * Cons : not flexible
 
-# Sipral(螺旋) Process
+# Spiral(螺旋) Process
 ![](media/20170924_152711.png)
 * incremental risk-oriented lifecycle model
 * 4 main phases :
@@ -181,13 +181,16 @@ From Barry Bohem
 * Both spiral and evolutionary prototyping model will work(兩個答案都對)
 
 # Lifecycle Documents
-![]()
+![](media/20170924_175856.png)
 * Documenting the activities carried out during the different phases
 * The document we produce are used to :
     * communicative details of the software systems
     * difference the colors, ensure the correct implementation
     * facilitate maintenance
     * ...
+* [Standardized document](https://www.udacity.com/wiki/sdp/projects#!#docs)
+    * heavyweight : provided by IEEE
+    * lightweight : provided by the teachers
 
 <hr>
 
