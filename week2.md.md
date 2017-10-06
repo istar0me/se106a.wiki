@@ -192,6 +192,33 @@ From Barry Bohem
     * heavyweight : provided by IEEE
     * lightweight : provided by the teachers
 
+# Classic Mistakes: People
+![](media/20170929_095959.png)
+* heroics(英雄事蹟) : 一人做全部的事
+* work environment
+* People management : lack of leadership, or leadership is exercised using the wrong means in the wrong way
+    * e.g. adding people to a project that is behind schedule
+
+# Classic Mistakes: Process
+![](media/20170929_101932.png)
+* Scheduling issues : without a realistic schedule, have an overly optimistic schedule
+* Planning issues
+* (Unforeseen) Failures
+
+# Classic Mistakes: Product
+![](media/20170929_102619.png)
+* Gold plating of requirements : have more requirements than they actually need
+* Feature creep : Adding more and more features that were not initialized planned
+* Research ≠ Development
+
+# Classic Mistakes : Technology
+* Silver-bullet syndrome : the situation where there is too much reliance on the advertised benefits of some previously unused technology
+    * we cannot expect technology alone to solve our software development issues
+* switching tools in the middle of a project : it has a steep learning curve
+* No version control
+
+
+
 <hr>
 
 # Apache 2.0 v.s. MIT
