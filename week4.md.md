@@ -1,5 +1,6 @@
 # 雜記
 * 記得到 otrak 資料夾輸入 `npm install`，安裝所需要的套件
+    * 註：若要安裝 package.json 檔案中的 devDependencies，需輸入`npm install --dev`
 * 須統一的項目
     * 用哪種風格(TDD or BDD)與函式庫(chai等)要事先規定(統一規定)
     * 也要統一是否要使用 GitHub
