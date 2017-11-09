@@ -19,15 +19,19 @@
 1. 切換到套件的資料夾
 2. 輸入`npm version <update_type>`
     * `update_type` 可為 major, minor, patch
+        * major : change API (backward-incompatible)
+        * minor : add features (backward-compatible)
+        * patch : fix bug
 3. 假設是一個小更新(bug fix)，輸入`npm version patch`
     * 原本的 v0.0.1 會更新成 v0.0.2
 4. 再輸入 `npm publish` 發佈到 npm 上
 
-* `updade_type` 補充
-    > If you were starting with a package 1.0.4, this is how you would specify the ranges:
-    * Patch releases: 1.0 or 1.0.x or ~1.0.4
-    * Minor releases: 1 or 1.x or ^1.0.4
-    * Major releases: * or x
+* 補充 : Semver for consumers
+    * 通常用於`npm install <package_name>@1.x`
+    *  If you were starting with a package 1.0.4, this is how you would specify the ranges:
+        * Patch releases: 1.0 or 1.0.x or ~1.0.4
+        * Minor releases: 1 or 1.x or ^1.0.4
+        * Major releases: * or x
     * 來源 : [13 - Semantic versioning and npm | npm Documentation](https://docs.npmjs.com/getting-started/semantic-versioning)
 * 詳細內容可參考官方文件 : [version | npm Documentation](https://docs.npmjs.com/cli/version)
 
