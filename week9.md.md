@@ -9,6 +9,7 @@
     4. 登入完成後，可輸入 `npm config ls` 來查看憑證是否已儲存在客戶端
     5. 發布之前，建議先把 `READMD.md`, `package.json`, `.gitignore` 填寫完成
         * 如何寫 `package.json` ? [package.json | npm Documentation](https://docs.npmjs.com/files/package.json)
+        * 新增 `package.json` 最簡單的方法是 `npm init` (填寫表單自動生成)或 `npm init --yes` (自動生成空白 `package.json`檔)
         * 如何寫 `.gitignore`? [Git - 紀錄變更到版本庫中](https://git-scm.com/book/zh-tw/v2/Git-%E5%9F%BA%E7%A4%8E-%E7%B4%80%E9%8C%84%E8%AE%8A%E6%9B%B4%E5%88%B0%E7%89%88%E6%9C%AC%E5%BA%AB%E4%B8%AD)內的「忽略不需要的檔案」一節
     6. 切換到要發布套件的資料夾，輸入 `npm publish` 來發布
     7. 若發布成功，可到 `https://npmjs.com/package/<package>` 檢查是否有發布成功
@@ -48,6 +49,7 @@
 # Q&A
 * [用十分鐘瞭解JavaScript的模組 -- 《還有關於npm套件管理的那些事情》](https://www.slideshare.net/ccckmit/javascript-npm)
     * 第 81 頁 : 為什麼 `module.exports = jslab` 後面要加 ` = jslab`
+    * 第 100 頁 : 為什麼 `npm publish ./` 後面要加 `./`
 * `module.exports` v.s. `exports`
     * [Node.js中exports与module.exports的区别](http://weizhifeng.net/node-js-exports-vs-module-exports.html)
 * npm scpoe 所代表的意思?
@@ -56,3 +58,5 @@
     * [scope | npm Documentation](https://docs.npmjs.com/misc/scope)
 
 # 雜記
+* 儘管是引用同一資料夾的檔案，`require("./getDetails")`仍然需要加上`./`
+* 如果是引用預設的模組或 npm 套件，則不需要加`./`
