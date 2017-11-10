@@ -18,17 +18,17 @@
 ### 更新 npm 模組
 > 當我們新增內容，想要發布新版的套件到 npm 時，該怎麼做？
 1. 切換到套件的資料夾
-2. 輸入`npm version <update_type>`
+2. 輸入 `npm version <update_type>` 來更改版本號
     * `update_type` 可為 major, minor, patch
         * major : change API (backward-incompatible)
         * minor : add features (backward-compatible)
         * patch : fix bug
-3. 假設是一個小更新(bug fix)，輸入`npm version patch`
+3. 假設是一個小更新(bug fix)，輸入 `npm version patch`
     * 原本的 v0.0.1 會更新成 v0.0.2
 4. 再輸入 `npm publish` 發佈到 npm 上
 
 * 補充 : Semver for consumers
-    * 通常用於`npm install <package_name>@1.x`
+    * 通常用於 `npm install <package_name>@1.x`
     *  If you were starting with a package 1.0.4, this is how you would specify the ranges:
         * Patch releases: 1.0 or 1.0.x or ~1.0.4
         * Minor releases: 1 or 1.x or ^1.0.4
@@ -46,17 +46,59 @@
   }
 ```
 
+# 設計模式 (design pattern)
+* 推薦四人幫的設計模式一書 : [Design Patterns - Wikiwand](https://www.wikiwand.com/en/Design_Patterns)
+* 推薦[博客來-重構：改善既有程式的設計 (二版)](http://www.books.com.tw/products/0010411649)
+    * 建議買紙本，因為左右會有新舊程式碼對照
+* 推薦[學習物件導向系統開發的六門課 - Google Play 圖書](https://play.google.com/store/books/details/%E6%9B%B9%E6%B0%B8%E5%BF%A0_%E5%AD%B8%E7%BF%92%E7%89%A9%E4%BB%B6%E5%B0%8E%E5%90%91%E7%B3%BB%E7%B5%B1%E9%96%8B%E7%99%BC%E7%9A%84%E5%85%AD%E9%96%80%E8%AA%B2?id=ULJuAgAAQBAJ)
+
+### UML (Uniform Model Language)
+UML diagram 可分成兩種 :
+* 結構圖(Structural Diagrams) : 偏向資料結構，決定哪些行為要放在哪裡
+* 行為圖(Behavioral Diagrams) : 偏向演算法
+
+* 可參考此PPT : [UML (Unified Modeling Language)](https://www.slideshare.net/tuanhaparis/uml-unified-modeling-language-54157690)
+
+### 資料流程圖 (data flow diagram)
+* ![](media/20171110_093031.png)
+
+### 流程圖
+* [[教學] 流程圖（Flow Chart）常用符號說明](https://free.com.tw/flow-chart-symbols-and-usage/)
+
 # Q&A
 * [用十分鐘瞭解JavaScript的模組 -- 《還有關於npm套件管理的那些事情》](https://www.slideshare.net/ccckmit/javascript-npm)
     * 第 81 頁 : 為什麼 `module.exports = jslab` 後面要加 ` = jslab`
     * 第 100 頁 : 為什麼 `npm publish ./` 後面要加 `./`
 * `module.exports` v.s. `exports`
     * [Node.js中exports与module.exports的区别](http://weizhifeng.net/node-js-exports-vs-module-exports.html)
-* npm scpoe 所代表的意思?
+* npm scope 所代表的意思?
     * `@somescope/somepackagename`
     * 代表想要創建同名的套件，但因為已經有人先發布了，所以在前面加上自己的username？
     * [scope | npm Documentation](https://docs.npmjs.com/misc/scope)
+* GitHub 的 Gist 是什麼？
+    * A : 可用來展示 code
+
+# 在 GitHub 上顯示數學表達式
+小小研究了一下，發現原來 GitHub 早期有原生支援 LaTex 與 MathJax，但因為[不易維護](https://goo.gl/fwnrfh)而取消這項功能，目前大概有這幾種方法能顯示數學表達式，
+
+1. 直接將數學表達式轉換成圖片
+    * [Online LaTeX Equation Editor](https://goo.gl/1icl5x)
+2. 將數學表達式轉換成向量的 svg 檔案 (不太清楚如何操作)
+    * 優點 : 向量圖放大不會失真
+    * [ipynb-examples/Typesetting Math Using MathJax.ipynb](https://goo.gl/6Zt5o8)
+3. 搭配 Chrome 擴充元件來顯示 mathjax
+    * [下載](https://goo.gl/UTN63g) / [測試網站](https://goo.gl/zh2dzt)
+    * 或安裝後可測試下列程式碼是否有轉換成數學表達式
+    * $$\sum_{i=0}^n i^2 = \frac{(n^2+n)(2n+1)}{6}$$
+4. 另外一個擴充元件也是新增對 KaTex 的支援，但不知道怎麼安裝...
+    * [KaTeXify: WebExtension to add KaTeX to websites like GitHub and Co](https://github.com/FlorianFranzen/KaTeXify)
+4. 直接向 GitHub 反映這個問題
+    * [Contact GitHub](https://goo.gl/54QUW)
+5. 棄用 GitHub, 轉換到 GitLab XD (建議)
+    * [數學表達式範例](https://goo.gl/iQhM18) / [兩者比較](https://goo.gl/XejTTO) / [官方文件(Math)](https://goo.gl/Ys8NEp)
+    * 註 : GitLab 支援的是 LaTex 的子級 KaTex
 
 # 雜記
 * 儘管是引用同一資料夾的檔案，`require("./getDetails")`仍然需要加上`./`
 * 如果是引用預設的模組或 npm 套件，則不需要加`./`
+* 如果需要用到資料庫，須有正規化的觀念
