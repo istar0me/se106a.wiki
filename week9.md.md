@@ -81,25 +81,27 @@ UML diagram 可分成兩種 :
 # 在 GitHub 上顯示數學表達式
 小小研究了一下，發現原來 GitHub 早期有原生支援 LaTex 與 MathJax，但因為[不易維護](https://goo.gl/fwnrfh)而取消這項功能，目前大概有這幾種方法能顯示數學表達式：
 
-1. 透過 codecogs 提供的 [API](https://goo.gl/yoAG3B) 直接轉換成 gif 或 svg
-    * `http://latex.codecogs.com/gif.latex?1+sin(x)`
-    * `http://latex.codecogs.com/svg.latex?1+sin(x)`
-    * 範例 : ![a^2+b^2=c^2](http://latex.codecogs.com/svg.latex?a^2+b^2=c^2)
-
-1. 直接將數學表達式轉換成圖片
-    * [Online LaTeX Equation Editor](https://goo.gl/1icl5x)
-2. 將數學表達式轉換成向量的 svg 檔案 (不太清楚如何操作)
-    * 優點 : 向量圖放大不會失真
-    * [ipynb-examples/Typesetting Math Using MathJax.ipynb](https://goo.gl/6Zt5o8)
-3. 搭配 Chrome 擴充元件來顯示 mathjax
-    * [下載](https://goo.gl/UTN63g) / [測試網站](https://goo.gl/zh2dzt)
-    * 或安裝後可測試下列程式碼是否有轉換成數學表達式
-    * $$\sum_{i=0}^n i^2 = \frac{(n^2+n)(2n+1)}{6}$$
-4. 另外一個擴充元件也是新增對 KaTex 的支援，但不知道怎麼安裝...
-    * [KaTeXify: WebExtension to add KaTeX to websites like GitHub and Co](https://github.com/FlorianFranzen/KaTeXify)
-4. 直接向 GitHub 反映這個問題
+1. 轉換成圖片
+    1. 透過 codecogs 提供的 [API](https://goo.gl/yoAG3B) 直接轉換成 gif 或 svg **(推薦)**
+        * 圖片網址 : `http://latex.codecogs.com/<file_type>.latex?<equation>`
+            * `<file_type>` 可為 gif 或 pdf
+        * 範例 : `![a^2+b^2=c^2](http://latex.codecogs.com/svg.latex?a^2+b^2=c^2)`
+        * 上面的程式碼顯示結果 : ![a^2+b^2=c^2](http://latex.codecogs.com/svg.latex?a^2+b^2=c^2)
+    2. 直接將數學表達式轉換成圖片
+        * [Online LaTeX Equation Editor](https://goo.gl/1icl5x)
+    3. 將數學表達式轉換成向量的 svg 檔案 (不太清楚如何操作)
+        * 優點 : 向量圖放大不會失真
+        * [ipynb-examples/Typesetting Math Using MathJax.ipynb](https://goo.gl/6Zt5o8)
+2. 讓使用者自行解決這個問題... XD
+    1. 搭配 Chrome 擴充元件來顯示 mathjax
+        * [下載](https://goo.gl/UTN63g) / [測試網站](https://goo.gl/zh2dzt)
+        * 安裝後可直接測試下列程式碼是否有轉換成數學表達式
+        * $$\sum_{i=0}^n i^2 = \frac{(n^2+n)(2n+1)}{6}$$
+    2. 另外一個擴充元件也是新增對 KaTex 的支援，但不知道怎麼安裝...
+        * [KaTeXify: WebExtension to add KaTeX to websites like GitHub and Co](https://github.com/FlorianFranzen/KaTeXify)
+3. 直接向 GitHub 反映這個問題
     * [Contact GitHub](https://goo.gl/54QUW)
-5. 棄用 GitHub, 轉換到 GitLab XD (推薦)
+4. 山不轉路轉。棄用 GitHub, 轉換到 GitLab **(推薦)**
     * [數學表達式範例](https://goo.gl/iQhM18) / [兩者比較](https://goo.gl/XejTTO) / [官方文件(Math)](https://goo.gl/Ys8NEp)
     * 註 : GitLab 支援的是 LaTex 的子集 KaTex
 
@@ -107,3 +109,4 @@ UML diagram 可分成兩種 :
 * 儘管是引用同一資料夾的檔案，`require("./getDetails")`仍然需要加上`./`
 * 如果是引用預設的模組或 npm 套件，則不需要加`./`
 * 如果需要用到資料庫，須有正規化的觀念
+* [善用RawGit存取GitHub Raw File | 鍵盤自耕農](https://blog.ccjeng.com/2015/07/GitHub-RawGit-Raw-File.html)
