@@ -81,9 +81,11 @@ UML diagram 可分成兩種 :
 # 在 GitHub 上顯示數學表達式
 小小研究了一下，發現原來 GitHub 早期有原生支援 LaTex 與 MathJax，但因為[不易維護](https://goo.gl/fwnrfh)而取消這項功能，目前大概有這幾種方法能顯示數學表達式：
 
-1. 透過 codecogs 提供的 [API](https://goo.gl/yoAG3B) 直接轉換成 gif 或 svg，範例：
+1. 透過 codecogs 提供的 [API](https://goo.gl/yoAG3B) 直接轉換成 gif 或 svg
     * `http://latex.codecogs.com/gif.latex?1+sin(x)`
     * `http://latex.codecogs.com/svg.latex?1+sin(x)`
+    * 範例 : ![a^2+b^2=c^2](http://latex.codecogs.com/svg.latex?a^2+b^2=c^2)
+
 1. 直接將數學表達式轉換成圖片
     * [Online LaTeX Equation Editor](https://goo.gl/1icl5x)
 2. 將數學表達式轉換成向量的 svg 檔案 (不太清楚如何操作)
