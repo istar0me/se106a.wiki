@@ -154,9 +154,9 @@ UML diagram 可分成兩種 :
 index.html:127 Uncaught ReferenceError: md2html is not defined
     at index.html:127
 ```
+* [善用RawGit存取GitHub Raw File | 鍵盤自耕農](https://blog.ccjeng.com/2015/07/GitHub-RawGit-Raw-File.html)
 
 # 雜記
 * 儘管是引用同一資料夾的檔案，`require("./getDetails")`仍然需要加上`./`
 * 如果是引用預設的模組或 npm 套件，則不需要加`./`
 * 如果需要用到資料庫，須有正規化的觀念
-* [善用RawGit存取GitHub Raw File | 鍵盤自耕農](https://blog.ccjeng.com/2015/07/GitHub-RawGit-Raw-File.html)
