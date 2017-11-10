@@ -96,7 +96,7 @@ UML diagram 可分成兩種 :
     * [Contact GitHub](https://goo.gl/54QUW)
 5. 棄用 GitHub, 轉換到 GitLab XD (建議)
     * [數學表達式範例](https://goo.gl/iQhM18) / [兩者比較](https://goo.gl/XejTTO) / [官方文件(Math)](https://goo.gl/Ys8NEp)
-    * 註 : GitLab 支援的是 LaTex 的子級 KaTex
+    * 註 : GitLab 支援的是 LaTex 的子集 KaTex
 
 # 雜記
 * 儘管是引用同一資料夾的檔案，`require("./getDetails")`仍然需要加上`./`
