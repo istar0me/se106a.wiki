@@ -32,6 +32,6 @@
 * GitHub flow ≠ Git flow
 
 * 在 CSS 與 jQuery 中
-    * # : id
+    * `#` : id
     * . : class
     * (都沒加) : tag
