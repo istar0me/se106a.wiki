@@ -105,6 +105,56 @@ UML diagram 可分成兩種 :
     * [數學表達式範例](https://goo.gl/iQhM18) / [兩者比較](https://goo.gl/XejTTO) / [官方文件(Math)](https://goo.gl/Ys8NEp)
     * 註 : GitLab 支援的是 LaTex 的子集 KaTex
 
+# 在 GitHub 上架站 : [RawGit](http://rawgit.com)
+
+剛剛試著要把視窗程式設計的 [Markdown Viewer](https://goo.gl/DyTq6L) 透過 RawGit 轉換成靜態網頁，但發現不論新舊版用瀏覽器都無法正常顯示，只有透過 electron 開啟才會正常顯示
+
+目前已知 electron 是透過 node.js(server-side)，因此能使用 `require` 方法，但瀏覽器不支援 `require`，須改採 `<script src=""></script>`
+
+問題 : 是否能在引用完 browserify 的 js 檔後，引用跨檔案的函數？
+* 如下面 index.html 想引用 viewer2.js 內的 md2html 函數
+
+原版 :
+```html
+<html>
+
+<head>
+    <!-- omitted -->
+</head>
+
+<body>
+    <script>var viewer = require('./viewer');</script>
+    <!-- omitted -->
+    <script>document.onload = viewer.md2html();</script>
+</body>
+
+</html>
+```
+
+新版 : 
+* 註 : 將 viewer.js 透過 browserify 轉換成 viewer2.js
+```html
+<html>
+
+<head>
+    <!-- omitted -->
+</head>
+
+<body>
+    <script src="viewer2.js"></script>
+    <!-- omitted -->
+    <script>document.onload = md2html();</script>
+</body>
+
+</html>
+```
+
+會出現如下的錯誤訊息 :
+```
+index.html:127 Uncaught ReferenceError: md2html is not defined
+    at index.html:127
+```
+
 # 雜記
 * 儘管是引用同一資料夾的檔案，`require("./getDetails")`仍然需要加上`./`
 * 如果是引用預設的模組或 npm 套件，則不需要加`./`
