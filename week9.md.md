@@ -154,7 +154,22 @@ UML diagram 可分成兩種 :
 index.html:127 Uncaught ReferenceError: md2html is not defined
     at index.html:127
 ```
+* solution : viewer.js 內不採用 module.exports 方法，改成直接宣告函數即可
+* 註 : 編輯完成仍然須透過 browserify 轉換
+```js
+// original :
+var M = module.exports = {}
+M.md2html = function() {
+    // omitted
+}
+
+// new :
+md2html() {
+    //omitted
+}
+```
 * [善用RawGit存取GitHub Raw File | 鍵盤自耕農](https://blog.ccjeng.com/2015/07/GitHub-RawGit-Raw-File.html)
+* 成果 : [Markdown Viewer](https://goo.gl/oKk1xY)
 
 # 雜記
 * 儘管是引用同一資料夾的檔案，`require("./getDetails")`仍然需要加上`./`
