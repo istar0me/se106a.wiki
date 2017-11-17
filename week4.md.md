@@ -7,7 +7,7 @@
 * package.json 描述專案的名稱、版本、所需的套件等
     * package.json 中的因為有輸入`"test": "mocha"`，因此在cmd中輸入`npm test`(指向mocha), `mocha`皆可執行測試
         * 若只要測試其中一個程式，可以輸入`mocha <path>`，如`mocha test/loginTest.js`
-    * 若要執行`try`的 script ，必須要輸入`npm run-script try` (`npm run-script <script name>`)
+    * 若要執行`try`的 script ，必須要輸入`npm run-script try`或`npm run try` (`npm run-script <script name>`)
     * (註:`npm test`為特別的例子，不用輸入`npm run-sript test`
     * 儘管 otrak 中的 package.json 內有放 license，一般建議還是要額外新增一個 license 檔案
     
