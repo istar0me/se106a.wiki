@@ -1,18 +1,19 @@
 # 發布 npm 模組
 * 操作過程 :
-    1. 檢查是否已經安裝 node.js 與 npm (如果沒有安裝須至官網下載並安裝)
+    1. 先到 npm 官網上檢查是否已經有撞名的套件
+    2. 檢查是否已經安裝 node.js 與 npm (如果沒有安裝須至官網下載並安裝)
         * `node -v` 查看 node.js 版本
         * `npm -v` 查看 npm 版本
         * 註 : `npm -version` 查看所有已安裝的 npm 套件版本
-    2. 在 npm 官網註冊帳號 (或在終端機中輸入`npm adduser`)
-    3. 輸入 `npm login` 來登入 npm
-    4. 登入完成後，可輸入 `npm config ls` 來查看憑證是否已儲存在客戶端
-    5. 發布之前，建議先把 `READMD.md`, `package.json`, `.gitignore` 填寫完成
+    3. 在 npm 官網註冊帳號 (或在終端機中輸入`npm adduser`)
+    4. 輸入 `npm login` 來登入 npm
+    5. 登入完成後，可輸入 `npm config ls` 來查看憑證是否已儲存在客戶端
+    6. 發布之前，建議先把 `READMD.md`, `package.json`, `.gitignore` 填寫完成
         * 如何寫 `package.json` ? [package.json | npm Documentation](https://docs.npmjs.com/files/package.json)
         * 新增 `package.json` 最簡單的方法是 `npm init` (填寫表單自動生成)或 `npm init --yes` (自動生成空白 `package.json`檔)
         * 如何寫 `.gitignore`? [Git - 紀錄變更到版本庫中](https://git-scm.com/book/zh-tw/v2/Git-%E5%9F%BA%E7%A4%8E-%E7%B4%80%E9%8C%84%E8%AE%8A%E6%9B%B4%E5%88%B0%E7%89%88%E6%9C%AC%E5%BA%AB%E4%B8%AD)內的「忽略不需要的檔案」一節
-    6. 切換到要發布套件的資料夾，輸入 `npm publish` 來發布
-    7. 若發布成功，可到 `https://npmjs.com/package/<package>` 檢查是否有發布成功
+    7. 切換到要發布套件的資料夾，輸入 `npm publish` 來發布
+    8. 若發布成功，可到 `https://npmjs.com/package/<package>` 檢查是否有發布成功
 * 詳細步驟可參考官方文件 : [12 - Publishing npm packages | npm Documentation](https://docs.npmjs.com/getting-started/publishing-npm-packages)
 
 ### 更新 npm 模組
