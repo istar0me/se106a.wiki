@@ -104,4 +104,5 @@
 * Markdown的圖片格式：`![placeholder](photo_url)`
     * photo_url中間不能有空格，且須加上副檔名
 * KeJyun學習日誌: [在github建立靜態網站](http://blog.kejyun.com/2013/06/Build-Web-Page-On-Github.html)
+    * [自己搭建的 GitHub Page](https://istar0me.github.io/se106a/)
 * 老師講解[alltracking](https://github.com/cccnqu/alltracking/wiki)的GitHub project
